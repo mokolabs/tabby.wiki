@@ -3,11 +3,14 @@
   `https://zed.dev`
 2. Install editor
 3. Open editor
+4. Install Zed CLI
 
 ## Homebrew
 1. Install homebrew:
     - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-2. Update profile $PATH in `~/.zshrc`.
+2. Open `~/.zshrc` file:
+    - `zed ~/.zshrc`
+3. Add homebrew to $PATH
 
 ## Ruby
 1. `brew install rbenv`
