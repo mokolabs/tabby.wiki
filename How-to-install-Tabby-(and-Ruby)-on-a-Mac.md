@@ -1,5 +1,3 @@
-# How to install Tabby (and Ruby) on a Mac
-
 ## ZED
 1. Download Zed editor:
   `https://zed.dev`
